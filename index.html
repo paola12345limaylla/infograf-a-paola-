@@ -1,0 +1,438 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">```html</p>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="es"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;Factores clave en la crianza de truchas&lt;/title&gt;</p>
+<p class="p1">&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}</p>
+<p class="p1">:root{--primary:#005F73;--secondary:#0A9396;--accent:#94D2BD;--bg:#F0F7F4;--card-bg:#FFFFFF;--text:#1A2E35;--text-light:#4A6B74;--border:#C8E0D8;--shadow:rgba(0,95,115,0.08);--shadow-hover:rgba(0,95,115,0.18)}</p>
+<p class="p1">html{scroll-behavior:smooth;font-size:16px}</p>
+<p class="p1">body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem 1.5rem;overflow:hidden;background:linear-gradient(160deg,var(--primary) 0%,#003844 40%,#0A9396 100%)}</p>
+<p class="p1">.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 600px 400px at 20% 80%,rgba(148,210,189,0.15),transparent),radial-gradient(ellipse 500px 500px at 80% 20%,rgba(10,147,150,0.2),transparent);pointer-events:none}</p>
+<p class="p1">.hero-waves{position:absolute;bottom:-2px;left:0;width:100%;overflow:hidden;line-height:0}</p>
+<p class="p1">.hero-waves svg{position:relative;display:block;width:calc(100% + 1.3px);height:80px}</p>
+<p class="p1">.hero-bubble{position:absolute;border-radius:50%;background:rgba(148,210,189,0.12);border:1px solid rgba(148,210,189,0.15);animation:float-up linear infinite;pointer-events:none}</p>
+<p class="p1">@keyframes float-up{0%{transform:translateY(100vh) scale(0.3);opacity:0}10%{opacity:1}90%{opacity:0.6}100%{transform:translateY(-10vh) scale(1);opacity:0}}</p>
+<p class="p1">.hero-content{position:relative;z-index:2;max-width:720px}</p>
+<p class="p1">.hero-icon{width:80px;height:80px;margin:0 auto 1.5rem;background:rgba(148,210,189,0.15);border:2px solid rgba(148,210,189,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.2rem;animation:pulse-ring 3s ease-in-out infinite}</p>
+<p class="p1">@keyframes pulse-ring{0%,100%{box-shadow:0 0 0 0 rgba(148,210,189,0.3)}50%{box-shadow:0 0 0 20px rgba(148,210,189,0)}}</p>
+<p class="p1">.hero h1{font-size:clamp(1.8rem,5vw,3.2rem);font-weight:800;color:#FFF;line-height:1.15;margin-bottom:1rem;letter-spacing:-0.02em}</p>
+<p class="p1">.hero h1 span{color:var(--accent)}</p>
+<p class="p1">.hero-subtitle{font-size:clamp(0.95rem,2vw,1.15rem);font-weight:300;color:rgba(255,255,255,0.7);max-width:520px;margin:0 auto 2rem}</p>
+<p class="p1">.hero-cta{display:inline-flex;align-items:center;gap:0.5rem;padding:0.85rem 2rem;background:var(--accent);color:var(--primary);font-weight:600;font-size:0.9rem;text-decoration:none;border-radius:50px;border:none;cursor:pointer;transition:all 0.3s ease;letter-spacing:0.02em}</p>
+<p class="p1">.hero-cta:hover{background:#fff;transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,0.2)}</p>
+<p class="p1">.hero-cta svg{width:18px;height:18px;transition:transform 0.3s}</p>
+<p class="p1">.hero-cta:hover svg{transform:translateY(3px)}</p>
+<p class="p2"><br></p>
+<p class="p1">.section{padding:4rem 1.5rem;max-width:1200px;margin:0 auto}</p>
+<p class="p1">.section-label{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.12em;color:var(--secondary);background:rgba(10,147,150,0.08);padding:0.4rem 1rem;border-radius:50px;margin-bottom:1rem}</p>
+<p class="p1">.section-title{font-size:clamp(1.5rem,3.5vw,2.2rem);font-weight:700;color:var(--primary);margin-bottom:0.6rem;letter-spacing:-0.02em}</p>
+<p class="p1">.section-desc{font-size:1rem;color:var(--text-light);max-width:560px;margin-bottom:2.5rem;font-weight:300}</p>
+<p class="p2"><br></p>
+<p class="p1">.cards-grid{display:grid;grid-template-columns:1fr;gap:1rem}</p>
+<p class="p1">@media(min-width:640px){.cards-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}}</p>
+<p class="p1">@media(min-width:1024px){.cards-grid{grid-template-columns:repeat(3,1fr);gap:1.5rem}}</p>
+<p class="p2"><br></p>
+<p class="p1">.card{position:relative;background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:1.5rem;cursor:pointer;transition:all 0.4s cubic-bezier(0.25,0.46,0.45,0.94);overflow:hidden;opacity:0;transform:translateY(30px)}</p>
+<p class="p1">.card.visible{opacity:1;transform:translateY(0)}</p>
+<p class="p1">.card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--secondary),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease}</p>
+<p class="p1">.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px var(--shadow-hover);border-color:var(--accent)}</p>
+<p class="p1">.card.visible:hover{transform:translateY(-6px)}</p>
+<p class="p1">.card:hover::before{transform:scaleX(1)}</p>
+<p class="p2"><br></p>
+<p class="p1">.card-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1rem;transition:transform 0.3s ease}</p>
+<p class="p1">.card:hover .card-icon{transform:scale(1.1) rotate(-3deg)}</p>
+<p class="p1">.card-icon.water{background:rgba(10,147,150,0.1)}</p>
+<p class="p1">.card-icon.temp{background:rgba(255,152,67,0.1)}</p>
+<p class="p1">.card-icon.oxygen{background:rgba(66,165,245,0.1)}</p>
+<p class="p1">.card-icon.weight{background:rgba(148,210,189,0.15)}</p>
+<p class="p1">.card-icon.danger{background:rgba(239,83,80,0.1)}</p>
+<p class="p1">.card-icon.food{background:rgba(255,193,7,0.1)}</p>
+<p class="p1">.card-icon.ph{background:rgba(171,71,188,0.1)}</p>
+<p class="p1">.card-icon.time{background:rgba(0,95,115,0.08)}</p>
+<p class="p1">.card-icon.result{background:rgba(76,175,80,0.1)}</p>
+<p class="p2"><br></p>
+<p class="p1">.card-label{font-size:0.72rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-light);margin-bottom:0.3rem}</p>
+<p class="p1">.card-value{font-size:1.6rem;font-weight:800;color:var(--primary);line-height:1.2;margin-bottom:0.4rem;letter-spacing:-0.02em}</p>
+<p class="p1">.card-value .unit{font-size:0.85rem;font-weight:500;color:var(--secondary);margin-left:2px}</p>
+<p class="p1">.card-desc{font-size:0.85rem;color:var(--text-light);font-weight:300;line-height:1.5}</p>
+<p class="p2"><br></p>
+<p class="p1">.card-detail{max-height:0;overflow:hidden;transition:max-height 0.5s ease,margin 0.3s ease,opacity 0.4s ease;opacity:0}</p>
+<p class="p1">.card.expanded .card-detail{max-height:200px;margin-top:1rem;opacity:1}</p>
+<p class="p1">.card-detail-inner{padding-top:0.8rem;border-top:1px dashed var(--border);font-size:0.8rem;color:var(--text-light);line-height:1.65}</p>
+<p class="p2"><br></p>
+<p class="p1">.card-expand-hint{display:flex;align-items:center;gap:0.3rem;font-size:0.7rem;color:var(--secondary);font-weight:500;margin-top:0.8rem;opacity:0.6;transition:opacity 0.3s}</p>
+<p class="p1">.card:hover .card-expand-hint{opacity:1}</p>
+<p class="p1">.card.expanded .card-expand-hint .hint-text{display:none}</p>
+<p class="p1">.card:not(.expanded) .card-expand-hint .hint-close{display:none}</p>
+<p class="p1">.card-expand-hint svg{width:14px;height:14px;transition:transform 0.3s}</p>
+<p class="p1">.card.expanded .card-expand-hint svg{transform:rotate(180deg)}</p>
+<p class="p2"><br></p>
+<p class="p1">.card.featured{grid-column:1/-1;background:linear-gradient(135deg,var(--primary),#003844);border-color:transparent;color:#fff;display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center;padding:2rem}</p>
+<p class="p1">@media(min-width:640px){.card.featured{grid-template-columns:auto 1fr}}</p>
+<p class="p1">.card.featured .card-label{color:rgba(255,255,255,0.5)}</p>
+<p class="p1">.card.featured .card-value{color:#fff}</p>
+<p class="p1">.card.featured .card-value .unit{color:var(--accent)}</p>
+<p class="p1">.card.featured .card-desc{color:rgba(255,255,255,0.7)}</p>
+<p class="p1">.card.featured::before{background:linear-gradient(90deg,var(--accent),#E0F2EE)}</p>
+<p class="p1">.card.featured .card-expand-hint{color:var(--accent)}</p>
+<p class="p1">.card.featured .card-detail-inner{border-color:rgba(255,255,255,0.15);color:rgba(255,255,255,0.65)}</p>
+<p class="p2"><br></p>
+<p class="p1">.featured-visual{width:100px;height:100px;position:relative;margin:0 auto}</p>
+<p class="p1">@media(min-width:640px){.featured-visual{margin:0}}</p>
+<p class="p1">.featured-ring{position:absolute;inset:0;border-radius:50%;border:3px solid rgba(148,210,189,0.25)}</p>
+<p class="p1">.featured-ring-progress{position:absolute;inset:0;border-radius:50%;border:3px solid transparent;border-top-color:var(--accent);border-right-color:var(--accent);animation:spin-ring 4s linear infinite}</p>
+<p class="p1">@keyframes spin-ring{to{transform:rotate(360deg)}}</p>
+<p class="p1">.featured-ring-inner{position:absolute;inset:12px;border-radius:50%;background:rgba(148,210,189,0.1);display:flex;align-items:center;justify-content:center;flex-direction:column}</p>
+<p class="p1">.featured-ring-inner .num{font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1}</p>
+<p class="p1">.featured-ring-inner .label{font-size:0.55rem;text-transform:uppercase;letter-spacing:0.08em;color:rgba(255,255,255,0.5);margin-top:2px}</p>
+<p class="p2"><br></p>
+<p class="p1">.stats-bar{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;padding:3rem 1.5rem;max-width:1200px;margin:0 auto}</p>
+<p class="p1">@media(min-width:768px){.stats-bar{grid-template-columns:repeat(4,1fr);gap:1.5rem}}</p>
+<p class="p1">.stat-item{text-align:center;padding:1.5rem 1rem;background:var(--card-bg);border:1px solid var(--border);border-radius:14px;transition:all 0.3s;opacity:0;transform:translateY(20px)}</p>
+<p class="p1">.stat-item.visible{opacity:1;transform:translateY(0)}</p>
+<p class="p1">.stat-item:hover{transform:translateY(-4px);box-shadow:0 12px 30px var(--shadow-hover)}</p>
+<p class="p1">.stat-item.visible:hover{transform:translateY(-4px)}</p>
+<p class="p1">.stat-number{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;color:var(--primary);line-height:1.1;letter-spacing:-0.03em}</p>
+<p class="p1">.stat-number .stat-suffix{font-size:0.55em;font-weight:500;color:var(--secondary)}</p>
+<p class="p1">.stat-label{font-size:0.75rem;color:var(--text-light);font-weight:400;margin-top:0.3rem}</p>
+<p class="p2"><br></p>
+<p class="p1">.timeline-section{background:linear-gradient(180deg,var(--bg) 0%,#E8F4F0 100%)}</p>
+<p class="p1">.timeline{position:relative;padding:2rem 0}</p>
+<p class="p1">.timeline::before{content:'';position:absolute;left:20px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--secondary),var(--accent),transparent)}</p>
+<p class="p1">@media(min-width:768px){.timeline::before{left:50%;transform:translateX(-50%)}}</p>
+<p class="p1">.timeline-item{position:relative;padding-left:56px;margin-bottom:2.5rem;opacity:0;transform:translateX(-20px);transition:all 0.6s ease}</p>
+<p class="p1">.timeline-item.visible{opacity:1;transform:translateX(0)}</p>
+<p class="p1">@media(min-width:768px){</p>
+<p class="p1">.timeline-item{padding-left:0;width:50%;margin-left:0}</p>
+<p class="p1">.timeline-item:nth-child(even){margin-left:50%;padding-left:3rem}</p>
+<p class="p1">.timeline-item:nth-child(odd){padding-right:3rem;text-align:right}</p>
+<p class="p1">.timeline-item:nth-child(even){transform:translateX(20px)}</p>
+<p class="p1">.timeline-item:nth-child(odd){transform:translateX(-20px)}</p>
+<p class="p1">.timeline-item:nth-child(even).visible,.timeline-item:nth-child(odd).visible{transform:translateX(0)}</p>
+<p class="p1">}</p>
+<p class="p1">.timeline-dot{position:absolute;left:14px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--card-bg);border:3px solid var(--secondary);z-index:2;transition:all 0.3s}</p>
+<p class="p1">.timeline-item:hover .timeline-dot{background:var(--secondary);box-shadow:0 0 0 6px rgba(10,147,150,0.15)}</p>
+<p class="p1">@media(min-width:768px){.timeline-dot{left:auto;right:-7px}.timeline-item:nth-child(even) .timeline-dot{left:-7px;right:auto}}</p>
+<p class="p1">.timeline-month{font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--secondary);margin-bottom:0.2rem}</p>
+<p class="p1">.timeline-title{font-size:1.05rem;font-weight:700;color:var(--primary);margin-bottom:0.3rem}</p>
+<p class="p1">.timeline-text{font-size:0.82rem;color:var(--text-light);font-weight:300;line-height:1.55}</p>
+<p class="p2"><br></p>
+<p class="p1">.gauges-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}</p>
+<p class="p1">@media(min-width:768px){.gauges-grid{grid-template-columns:repeat(4,1fr)}}</p>
+<p class="p1">.gauge-card{background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:1.5rem;text-align:center;transition:all 0.3s;opacity:0;transform:scale(0.95)}</p>
+<p class="p1">.gauge-card.visible{opacity:1;transform:scale(1)}</p>
+<p class="p1">.gauge-card:hover{transform:translateY(-4px);box-shadow:0 15px 35px var(--shadow-hover)}</p>
+<p class="p1">.gauge-card.visible:hover{transform:translateY(-4px)}</p>
+<p class="p1">.gauge-svg{width:110px;height:110px;margin:0 auto 1rem;position:relative}</p>
+<p class="p1">.gauge-bg{fill:none;stroke:rgba(0,95,115,0.06);stroke-width:8}</p>
+<p class="p1">.gauge-fill{fill:none;stroke-width:8;stroke-linecap:round;transform:rotate(-90deg);transform-origin:center;transition:stroke-dashoffset 1.5s cubic-bezier(0.4,0,0.2,1)}</p>
+<p class="p1">.gauge-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}</p>
+<p class="p1">.gauge-val{font-size:1.2rem;font-weight:800;color:var(--primary);line-height:1}</p>
+<p class="p1">.gauge-unit{font-size:0.6rem;font-weight:500;color:var(--text-light);text-transform:uppercase;letter-spacing:0.05em;margin-top:2px}</p>
+<p class="p1">.gauge-label{font-size:0.78rem;font-weight:600;color:var(--primary);margin-bottom:0.2rem}</p>
+<p class="p1">.gauge-range{font-size:0.7rem;color:var(--text-light);font-weight:300}</p>
+<p class="p2"><br></p>
+<p class="p1">.result-banner{background:linear-gradient(135deg,var(--primary),#003844,var(--secondary));border-radius:20px;padding:3rem 2rem;text-align:center;color:#fff;position:relative;overflow:hidden;margin-top:2rem}</p>
+<p class="p1">.result-banner::before{content:'';position:absolute;top:-50%;right:-20%;width:300px;height:300px;border-radius:50%;background:rgba(148,210,189,0.08);pointer-events:none}</p>
+<p class="p1">.result-banner::after{content:'';position:absolute;bottom:-30%;left:-10%;width:200px;height:200px;border-radius:50%;background:rgba(10,147,150,0.1);pointer-events:none}</p>
+<p class="p1">.result-banner .r-icon{font-size:2.5rem;margin-bottom:1rem;position:relative;z-index:1}</p>
+<p class="p1">.result-banner h3{font-size:clamp(1.2rem,3vw,1.6rem);font-weight:700;margin-bottom:0.6rem;position:relative;z-index:1}</p>
+<p class="p1">.result-banner h3 span{color:var(--accent)}</p>
+<p class="p1">.result-banner p{font-size:0.95rem;font-weight:300;color:rgba(255,255,255,0.7);max-width:500px;margin:0 auto;position:relative;z-index:1;line-height:1.65}</p>
+<p class="p2"><br></p>
+<p class="p1">footer{background:var(--primary);color:rgba(255,255,255,0.6);padding:2rem 1.5rem;text-align:center;font-size:0.75rem;line-height:1.8}</p>
+<p class="p1">footer strong{color:var(--accent);font-weight:500}</p>
+<p class="p2"><br></p>
+<p class="p1">.scroll-top{position:fixed;bottom:1.5rem;right:1.5rem;width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,95,115,0.3);opacity:0;transform:translateY(10px);transition:all 0.3s;z-index:100}</p>
+<p class="p1">.scroll-top.show{opacity:1;transform:translateY(0)}</p>
+<p class="p1">.scroll-top:hover{background:var(--secondary);transform:translateY(-2px)}</p>
+<p class="p1">.scroll-top svg{width:20px;height:20px}</p>
+<p class="p2"><br></p>
+<p class="p1">.toast{position:fixed;bottom:5rem;left:50%;transform:translateX(-50%) translateY(20px);background:var(--primary);color:#fff;padding:0.75rem 1.5rem;border-radius:12px;font-size:0.82rem;font-weight:500;box-shadow:0 10px 30px rgba(0,0,0,0.2);opacity:0;transition:all 0.4s ease;z-index:200;pointer-events:none;white-space:nowrap}</p>
+<p class="p1">.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header class="hero" id="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-icon"&gt;🐟&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Factores clave en la crianza de &lt;span&gt;truchas&lt;/span&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="hero-subtitle"&gt;Infografía interactiva basada en datos científicos sobre los parámetros óptimos para la producción eficiente de truchas en estanques.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;a href="#datos" class="hero-cta"&gt;Explorar datos&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M12 5v14M19 12l-7 7-7-7"/&gt;&lt;/svg&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-waves"&gt;&lt;svg viewBox="0 0 1200 80" preserveAspectRatio="none"&gt;&lt;path d="M0,40 C200,80 400,0 600,40 C800,80 1000,0 1200,40 L1200,80 L0,80 Z" fill="#F0F7F4"/&gt;&lt;/svg&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="stats-bar" id="stats"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stat-item" data-delay="0"&gt;&lt;div class="stat-number"&gt;&lt;span class="counter" data-target="7"&gt;0&lt;/span&gt;&lt;span class="stat-suffix"&gt; meses&lt;/span&gt;&lt;/div&gt;&lt;div class="stat-label"&gt;Tiempo de cosecha&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stat-item" data-delay="100"&gt;&lt;div class="stat-number"&gt;&lt;span class="counter" data-target="250"&gt;0&lt;/span&gt;&lt;span class="stat-suffix"&gt; g&lt;/span&gt;&lt;/div&gt;&lt;div class="stat-label"&gt;Peso comercial&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stat-item" data-delay="200"&gt;&lt;div class="stat-number"&gt;&lt;span class="counter" data-target="45"&gt;0&lt;/span&gt;&lt;span class="stat-suffix"&gt; %&lt;/span&gt;&lt;/div&gt;&lt;div class="stat-label"&gt;Proteína en dieta&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stat-item" data-delay="300"&gt;&lt;div class="stat-number"&gt;&lt;span class="counter" data-target="20"&gt;0&lt;/span&gt;&lt;span class="stat-suffix"&gt; %&lt;/span&gt;&lt;/div&gt;&lt;div class="stat-label"&gt;Mortalidad larval&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" id="datos"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-label"&gt;📊 Parámetros de crianza&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="section-title"&gt;Condiciones óptimas del entorno&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="section-desc"&gt;Cada variable ambiental influye directamente en la supervivencia y el crecimiento de las truchas.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="cards-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon temp"&gt;🌡️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;Temperatura ideal&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;10–12&lt;span class="unit"&gt;°C&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Rango óptimo para metabolismo eficiente.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;Por debajo de 8°C el crecimiento se detiene casi por completo. Por encima de 15°C se generan estrés térmico, menor consumo de alimento y mayor susceptibilidad a enfermedades.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon temp"&gt;🌡️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;Temperatura máxima&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;13&lt;span class="unit"&gt;°C&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Límite crítico superior del agua.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;Superar los 13°C reduce la concentración de oxígeno disuelto y aumenta la carga bacteriana. Se recomienda seleccionar zonas de alta altitud (&amp;gt;2800 m.s.n.m.) para mantener temperaturas estables.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon oxygen"&gt;💧&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;Oxígeno disuelto&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;≥ 6.5&lt;span class="unit"&gt;mg/L&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Mínimo para desarrollo saludable.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;Niveles inferiores a 5 mg/L provocan asfixia y mortalidad masiva. Se recomienda usar aireadores en estanques de alta densidad y mantener renovación constante de agua.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon ph"&gt;🔬&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;pH del agua&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;6–9&lt;span class="unit"&gt;pH&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Rango tolerable para la especie.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;El pH ideal se sitúa entre 6.5 y 8. Valores ácidos (&amp;lt;5) o alcalinos (&amp;gt;9) dañan las branquias y afectan la absorción de nutrientes. Se debe monitorear semanalmente.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon food"&gt;🍽️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;Proteína en dieta&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;40–45&lt;span class="unit"&gt;%&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Contenido proteico del alimento balanceado.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;La dieta debe incluir harina de pescado como fuente principal de proteína. En alevinos se requiere hasta 45%, reduciéndose gradualmente a 35% en la fase de engorde final.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon danger"&gt;💓&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;Mortalidad larval&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;~20&lt;span class="unit"&gt;%&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Tasa esperada en etapa de alevinaje.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;Las principales causas son canibalismo, deficiencia de oxígeno y fallas en la alimentación inicial. Con manejo técnico adecuado, esta tasa puede reducirse al 10–12%.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon weight"&gt;⚖️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;Peso comercial&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;250&lt;span class="unit"&gt;g&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Peso objetivo al momento de la cosecha.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;A los 250g la trucha alcanza su mejor relación costo-beneficio. Pesos mayores requieren más alimento con conversión decreciente, encareciendo la producción.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card" data-delay="700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-icon time"&gt;⏱️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;Desarrollo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;Progresivo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Crecimiento continuo y sostenido.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Toca para más info&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;El crecimiento no es lineal: es lento el primer mes, se acelera entre el segundo y quinto mes, y se estabiliza hacia el séptimo. La tasa de conversión alimenticia óptima es de 1.2–1.5 kg de alimento por kg de trucha.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" id="indicadores"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-label"&gt;🎯 Indicadores clave&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 class="section-title"&gt;Medición en tiempo real&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="section-desc"&gt;Parámetros que deben monitorearse constantemente para garantizar una producción exitosa.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="gauges-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gauge-card" data-delay="0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-svg"&gt;&lt;svg viewBox="0 0 120 120"&gt;&lt;circle class="gauge-bg" cx="60" cy="60" r="48"/&gt;&lt;circle class="gauge-fill" cx="60" cy="60" r="48" stroke="#0A9396" stroke-dasharray="301.6" stroke-dashoffset="301.6" data-percent="80"/&gt;&lt;/svg&gt;&lt;div class="gauge-center"&gt;&lt;div class="gauge-val"&gt;11°C&lt;/div&gt;&lt;div class="gauge-unit"&gt;Temp.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-label"&gt;Temperatura&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-range"&gt;Rango: 10–12°C&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gauge-card" data-delay="150"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-svg"&gt;&lt;svg viewBox="0 0 120 120"&gt;&lt;circle class="gauge-bg" cx="60" cy="60" r="48"/&gt;&lt;circle class="gauge-fill" cx="60" cy="60" r="48" stroke="#42A5F5" stroke-dasharray="301.6" stroke-dashoffset="301.6" data-percent="72"/&gt;&lt;/svg&gt;&lt;div class="gauge-center"&gt;&lt;div class="gauge-val"&gt;7.2&lt;/div&gt;&lt;div class="gauge-unit"&gt;mg/L&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-label"&gt;Oxígeno&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-range"&gt;Mínimo: 6.5 mg/L&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gauge-card" data-delay="300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-svg"&gt;&lt;svg viewBox="0 0 120 120"&gt;&lt;circle class="gauge-bg" cx="60" cy="60" r="48"/&gt;&lt;circle class="gauge-fill" cx="60" cy="60" r="48" stroke="#94D2BD" stroke-dasharray="301.6" stroke-dashoffset="301.6" data-percent="60"/&gt;&lt;/svg&gt;&lt;div class="gauge-center"&gt;&lt;div class="gauge-val"&gt;7.5&lt;/div&gt;&lt;div class="gauge-unit"&gt;pH&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-label"&gt;pH del agua&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-range"&gt;Rango: 6–9&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gauge-card" data-delay="450"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-svg"&gt;&lt;svg viewBox="0 0 120 120"&gt;&lt;circle class="gauge-bg" cx="60" cy="60" r="48"/&gt;&lt;circle class="gauge-fill" cx="60" cy="60" r="48" stroke="#FFC107" stroke-dasharray="301.6" stroke-dashoffset="301.6" data-percent="88"/&gt;&lt;/svg&gt;&lt;div class="gauge-center"&gt;&lt;div class="gauge-val"&gt;42%&lt;/div&gt;&lt;div class="gauge-unit"&gt;Prot.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-label"&gt;Proteína en dieta&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="gauge-range"&gt;Rango: 40–45%&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" style="padding-top:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card featured" data-delay="0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="featured-visual"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="featured-ring"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="featured-ring-progress"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="featured-ring-inner"&gt;&lt;div class="num"&gt;7&lt;/div&gt;&lt;div class="label"&gt;meses&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-label"&gt;🐟 Producción&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-value"&gt;7 meses&lt;span class="unit"&gt; para cosecha&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-desc"&gt;Desde la siembra de alevinos hasta alcanzar el peso comercial óptimo de 250 gramos.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-expand-hint"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;span class="hint-text"&gt;Ver detalles&lt;/span&gt;&lt;span class="hint-close"&gt;Cerrar&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card-detail"&gt;&lt;div class="card-detail-inner"&gt;El ciclo productivo incluye: alevinaje (1 mes), cría (2 meses), engorde (3 meses) y finalización (1 mes). La densidad recomendada es de 5–8 truchas/m² en estanques con renovación de agua.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="timeline-section" id="cronologia"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section" style="padding-top:4rem;padding-bottom:4rem"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="section-label"&gt;⏱️ Cronología de crecimiento&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="section-title"&gt;Desarrollo progresivo&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="section-desc"&gt;Evolución del peso aproximado durante los 7 meses del ciclo productivo.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="timeline"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="timeline-item" data-delay="0"&gt;&lt;div class="timeline-dot"&gt;&lt;/div&gt;&lt;div class="timeline-month"&gt;Mes 1 — Alevinaje&lt;/div&gt;&lt;div class="timeline-title"&gt;1–5 gramos&lt;/div&gt;&lt;div class="timeline-text"&gt;Etapa crítica con alta mortalidad. Alimentación con alimento finamente molido y alta frecuencia (6–8 veces/día).&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="timeline-item" data-delay="150"&gt;&lt;div class="timeline-dot"&gt;&lt;/div&gt;&lt;div class="timeline-month"&gt;Mes 2–3 — Cría&lt;/div&gt;&lt;div class="timeline-title"&gt;5–40 gramos&lt;/div&gt;&lt;div class="timeline-text"&gt;Crecimiento acelerado. Se reduce la frecuencia a 4 veces/día. Primer muestreo de biomasa para ajustar ración.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="timeline-item" data-delay="300"&gt;&lt;div class="timeline-dot"&gt;&lt;/div&gt;&lt;div class="timeline-month"&gt;Mes 4–5 — Engorde&lt;/div&gt;&lt;div class="timeline-title"&gt;40–150 gramos&lt;/div&gt;&lt;div class="timeline-text"&gt;Máxima tasa de crecimiento. Alimentación 3 veces/día con gránulos de 4–6 mm. Control sanitario semanal.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="timeline-item" data-delay="450"&gt;&lt;div class="timeline-dot"&gt;&lt;/div&gt;&lt;div class="timeline-month"&gt;Mes 6–7 — Finalización&lt;/div&gt;&lt;div class="timeline-title"&gt;150–250 gramos&lt;/div&gt;&lt;div class="timeline-text"&gt;Crecimiento se desacelera. Se reduce proteína al 35%. Ayuno de 24h antes de la cosecha para vaciar el tracto digestivo.&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" style="padding-top:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="result-banner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="r-icon"&gt;🔬&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;Mayor productividad con &lt;span&gt;control técnico&lt;/span&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;El seguimiento riguroso de cada parámetro garantiza una producción eficiente, reduce pérdidas y mejora la calidad del producto final. La diferencia entre producción artesanal y técnica puede superar el 40% de rendimiento.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;strong&gt;Fuente:&lt;/strong&gt; Choquehuayta Huaynacho, A. H. (2008). Manual de crianza de truchas en estanques y lombricultura.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;strong&gt;Diseñado por:&lt;/strong&gt; Paola Lima</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="scroll-top" id="scrollTop" aria-label="Volver arriba"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;&lt;path d="M12 19V5M5 12l7-7 7 7"/&gt;&lt;/svg&gt;</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="toast" id="toast"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">(function(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>var hero=document.getElementById('hero');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>for(var i=0;i&lt;12;i++){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>var b=document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.className='hero-bubble';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>var size=Math.random()*30+8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.style.width=size+'px';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.style.height=size+'px';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.style.left=Math.random()*100+'%';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.style.animationDuration=(Math.random()*8+6)+'s';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.style.animationDelay=(Math.random()*10)+'s';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>hero.appendChild(b);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>var toastEl=document.getElementById('toast');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>var toastTimer;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function showToast(msg){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>clearTimeout(toastTimer);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>toastEl.textContent=msg;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>toastEl.classList.add('show');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2500);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.card').forEach(function(card){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>card.addEventListener('click',function(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>var wasExpanded=card.classList.contains('expanded');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>card.classList.toggle('expanded');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!wasExpanded) showToast('💡 Información ampliada');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function animateCounters(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll('.counter').forEach(function(counter){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(counter.dataset.animated) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>var target=parseInt(counter.dataset.target);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>var duration=1500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>var start=0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>var startTime=null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>function step(timestamp){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!startTime) startTime=timestamp;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>var progress=Math.min((timestamp-startTime)/duration,1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>var eased=1-Math.pow(1-progress,3);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>counter.textContent=Math.floor(eased*target);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(progress&lt;1) requestAnimationFrame(step);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>else counter.textContent=target;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>counter.dataset.animated='1';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>requestAnimationFrame(step);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function animateGauges(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll('.gauge-fill').forEach(function(fill){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(fill.dataset.animated) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>var pct=parseInt(fill.dataset.percent)/100;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>var circumference=301.6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>fill.style.strokeDashoffset=circumference-(circumference*pct);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>fill.dataset.animated='1';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>var observer=new IntersectionObserver(function(entries){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>entries.forEach(function(entry){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(entry.isIntersecting){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>var el=entry.target;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>var delay=parseInt(el.dataset.delay)||0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(function(){</p>
+<p class="p1"><span class="Apple-converted-space">          </span>el.classList.add('visible');</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if(el.classList.contains('stat-item')) animateCounters();</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if(el.classList.contains('gauge-card')) animateGauges();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},delay);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>observer.unobserve(el);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},{threshold:0.15});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.card,.stat-item,.gauge-card,.timeline-item').forEach(function(el){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>observer.observe(el);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>var scrollBtn=document.getElementById('scrollTop');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>window.addEventListener('scroll',function(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(window.scrollY&gt;400) scrollBtn.classList.add('show');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>else scrollBtn.classList.remove('show');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>scrollBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});</p>
+<p class="p1">})();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+<p class="p1">```</p>
+</body>
+</html>
